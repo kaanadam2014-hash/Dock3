@@ -1,0 +1,5 @@
+pynput; sys_platform != "linux"
+evdev; sys_platform == "linux"
+obsws-python
+qrcode
+psutil
